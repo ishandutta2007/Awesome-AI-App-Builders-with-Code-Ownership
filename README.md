@@ -47,6 +47,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Fabricate](https://fabricate.build/)** | Intelligent AI platform for building production-ready apps with developer ownership. | Paid plans based on credits (Pro, Scale) | 60 credits/mo | Bootstrapped |
 | **[VibeKit.bot](https://vibekit.bot/)** | Phone-first AI app builder. Each app runs a hosted coding agent on a live subdomain, with its code in a standard GitHub repo (clone/fork/push, fully exportable). BYOK Anthropic/OpenAI. Native iOS app. | Credits (PAYG) + Builder/Pro subscriptions | Always-free model tier + $1 signup credit | Bootstrapped |
 | **[SPOE](https://spoe.ai/)** | Private AI app builder for full-stack Next.js, Fastify and Postgres apps on Venice's private models. A second model reviews every change, and every export is signed (Ed25519) and runs with docker compose up, with no SPOE dependency. | Plans from US$25/month or credit packs from US$19; the first payment of any size unlocks export permanently | 5 free prompts a day on the default models, 3 projects, no card | Bootstrapped |
+| **[Greta.sh](https://www.greta.sh/)** | AI app and website builder that generates full-stack apps (frontend, backend, database) from a chat prompt and deploys them to a live URL, with an in-browser code editor and GitHub version control. | Starter: $20/mo, Pro: $50/mo, Business: $200/mo | 5 credits/day with code viewer | Early stage (not disclosed) |
 
 ### 🔬 Advanced & Specialized Platforms
 
